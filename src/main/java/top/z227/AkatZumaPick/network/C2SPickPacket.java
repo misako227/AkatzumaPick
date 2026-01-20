@@ -58,22 +58,18 @@ public class C2SPickPacket {
             return var10000;
         }, ItemStack.EMPTY, Function.identity());
         if (!itemStack.isEmpty()) {
-            //todo
-            BlockPos pos = getTerminalPos(itemStack, player);
-            if (pos != null) {
-                System.out.println( pos);
-            }
+            pickItemStack(itemStack, player);
+
         }
     }
 
     //服务端处理
-    public BlockPos getTerminalPos(ItemStack stack, Player player) {
+    public void pickItemStack(ItemStack stack, Player player) {
         Level worldIn = player.level();
         if (stack.hasTag() && stack.getTag().contains("BindX")) {
 //            if (worldIn.isClientSide) {
 //                return null;
 //            }
-
             int x = stack.getTag().getInt("BindX");
             int y = stack.getTag().getInt("BindY");
             int z = stack.getTag().getInt("BindZ");
@@ -95,14 +91,9 @@ public class C2SPickPacket {
                     if(!oldItem.isEmpty()){
                         terminal.pushStack(oldItem);    // 将玩家背包的物品放入汤姆存储
                     }
-
-
-
                 }
             }
-            return pos;
         }
-        return null;
     }
 
 }
