@@ -1,0 +1,15 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "top.z227.AkatZumaPick.mixin",
+    "compatibilityLevel": "JAVA_17",
+    "refmap": "akatzumapick.refmap.json",
+    "mixins": [],
+    "client": [
+        "MinecraftMixin"
+    ],
+    "server": [],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

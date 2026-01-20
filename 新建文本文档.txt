@@ -1,0 +1,9 @@
+1.修改gradle.properties
+	mod_id
+	mod_name
+	mod_group_id
+	
+modid不能用-，用_
+
+修改minxin.json
+genIntellijRuns
