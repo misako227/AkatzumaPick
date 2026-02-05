@@ -3,6 +3,9 @@
 作者：[5中生有](https://center.mcmod.cn/60332/) 、AkatZuma、[くじょう-アイ](https://center.mcmod.cn/131109/)
 
 
+mcmod：https://www.mcmod.cn/class/24369.html
+modrinth：https://modrinth.com/mod/akatzumapick
+
 ==============================
 
 功能：
@@ -11,12 +14,17 @@
 * 单人模式每次加载存档后，需要先手动打开一次终端
 
 
-
+* When players select blocks (default middle mouse button), if the item is not found in the inventory, it will be retrieved from Tom's Simple Storage and replace the item held by the player;
+* Requires a bound high-end wireless terminal in the player's backpack;
+* In single-player mode, the terminal must be manually opened once after each save file load.
+* 
 ==============================
 
 
 
-
+Source code
+github： https://github.com/misako227/AkatzumaPick
+gitee： https://gitee.com/misako227/akatzuma-pick
 
 
 
