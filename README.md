@@ -4,6 +4,7 @@
 
 
 mcmod：https://www.mcmod.cn/class/24369.html
+
 modrinth：https://modrinth.com/mod/akatzumapick
 
 ==============================
@@ -13,6 +14,7 @@ modrinth：https://modrinth.com/mod/akatzumapick
 * 需要玩家背包中有绑定过的高级无线终端
 * 单人模式每次加载存档后，需要先手动打开一次终端
 
+<br>
 
 * When players select blocks (default middle mouse button), if the item is not found in the inventory, it will be retrieved from Tom's Simple Storage and replace the item held by the player;
 * Requires a bound high-end wireless terminal in the player's backpack;
@@ -23,7 +25,9 @@ modrinth：https://modrinth.com/mod/akatzumapick
 
 
 Source code
+
 github： https://github.com/misako227/AkatzumaPick
+
 gitee： https://gitee.com/misako227/akatzuma-pick
 
 
