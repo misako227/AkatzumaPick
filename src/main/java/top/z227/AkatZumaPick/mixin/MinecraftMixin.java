@@ -7,13 +7,14 @@ import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.phys.HitResult;
+import net.neoforged.neoforge.network.PacketDistributor;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.LocalCapture;
 import top.z227.AkatZumaPick.network.C2SPickPacket;
-import top.z227.AkatZumaPick.network.NetworkHandle;
+
 
 @Mixin(Minecraft.class)
 public class MinecraftMixin {
@@ -28,7 +29,7 @@ public class MinecraftMixin {
             locals = LocalCapture.CAPTURE_FAILSOFT,
             cancellable = true)
     public void pickBlock(CallbackInfo ci, boolean flag, BlockEntity blockentity, HitResult.Type hitresult$type,
-                          ItemStack itemstack,Inventory inventory) {
+                          ItemStack itemstack, Inventory inventory) {
         Minecraft minecraft = (Minecraft) (Object) this;
         LocalPlayer player = minecraft.player;
 
@@ -47,12 +48,13 @@ public class MinecraftMixin {
             }
         }else if(i == -1){
             //汤姆存储处理
-            NetworkHandle.INSTANCE.sendToServer(new C2SPickPacket(itemstack));
+            PacketDistributor.sendToServer(new C2SPickPacket(itemstack));
 
         }
         ci.cancel();
 
     }
+
 
 
 }
