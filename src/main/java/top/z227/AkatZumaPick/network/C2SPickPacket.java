@@ -102,6 +102,7 @@ public class C2SPickPacket implements CustomPacketPayload {
                     terminal.getStacks();
                     terminal.updateServer();
                     StoredItemStack storedItemStack =  terminal.pullStack(storedStack, count);
+                    if(storedItemStack == null)return;
                     ItemStack itemStack = storedItemStack.getStack();   // 获取汤姆存储里面的物品
                     itemStack.setCount(((int) storedItemStack.getQuantity())); // 设置物品数量
                     Inventory playerInv = player.getInventory();
